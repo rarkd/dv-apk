@@ -1,0 +1,11 @@
+package com.google.android.gms.internal.measurement;
+
+/* JADX INFO: renamed from: com.google.android.gms.internal.measurement.z4, reason: case insensitive filesystem */
+/* JADX INFO: loaded from: classes.dex */
+public interface InterfaceC0286z4 extends A4 {
+    void a(G3 g3);
+
+    int c();
+
+    InterfaceC0279y4 d();
+}

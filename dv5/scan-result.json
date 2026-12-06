@@ -1,0 +1,167 @@
+{
+  "app": {
+    "name": "HokiTime",
+    "package": "com.hokitime.app",
+    "buildConfigApplicationId": "com.hokitime.bet",
+    "versionName": "1.0.3",
+    "versionCode": 1000,
+    "minSdkVersion": 21,
+    "targetSdkVersion": 34,
+    "compileSdkVersion": 33,
+    "engine": "Unity 2019.4.40f1 (IL2CPP + xLua + Vuplex WebView)",
+    "channel": 2010001,
+    "assetVersion": "1.0.1",
+    "signingCertificate": {
+      "subject": "C=bb, ST=b, L=b, O=b, OU=b, CN=bb",
+      "sha256": "28:91:05:25:AD:45:F7:26:67:A4:D9:2E:E1:DB:D7:9A:66:E1:1C:DF:86:65:0D:0B:D5:5F:25:F0:21:E6:F3:31",
+      "source": "dv5/com.hokitime.app.apk (META-INF/KEY0.RSA)"
+    },
+    "sources": [
+      "dv5/app/src/main/AndroidManifest.xml:3-13,90",
+      "dv5/app/build.gradle:6-15",
+      "dv5/app/src/main/java/com/hokitime/bet/BuildConfig.java:5-10",
+      "dv5/app/src/main/assets/config.bytes:2-3"
+    ]
+  },
+  "domains": {
+    "mainUrls": [
+      {
+        "field": "updateUrls[0]",
+        "url": "https://htzy01.top/updates",
+        "source": "dv5/app/src/main/assets/config.bytes:12"
+      },
+      {
+        "field": "updateUrls[1]",
+        "url": "https://htzy02.top/updates",
+        "source": "dv5/app/src/main/assets/config.bytes:13"
+      },
+      {
+        "field": "updateUrls[2]",
+        "url": "https://htzy03.top/updates",
+        "source": "dv5/app/src/main/assets/config.bytes:14"
+      },
+      {
+        "field": "updateUrls[3]",
+        "url": "https://htzy04.top/updates",
+        "source": "dv5/app/src/main/assets/config.bytes:15"
+      },
+      {
+        "field": "updateUrls[4]",
+        "url": "https://htzy05.top/updates",
+        "source": "dv5/app/src/main/assets/config.bytes:16"
+      }
+    ],
+    "assetBundlesSummary": {
+      "manifestFile": "dv5/app/src/main/assets/manifest",
+      "totalAssetBundles": 8873,
+      "sampleGamblingAndLuaBundles": [
+        "luabytes/lobby",
+        "luabytes/game_slot",
+        "luabytes/game_baccarat",
+        "game_mahjong/materials",
+        "game_superace/atalas2",
+        "game_sweetbonanza/prefabs/spine_m2",
+        "game_fortunedragon/music",
+        "game_fortunegem2/prefabs/spine_multifly",
+        "game_ganeshagold/atalas",
+        "game_kraken/music",
+        "game_plinko/atalas",
+        "game_crash/materials",
+        "game_crazy777/atalas",
+        "game_teenpatti/atalas2"
+      ]
+    }
+  },
+  "endpoints": [
+    {
+      "method": "GET",
+      "base": "https://htzy01.top..htzy05.top/updates",
+      "path": "/updates (StartCheckValidDomain / RequestRemoteVersion / RequestRemoteVersionInfo)",
+      "description": "Pengecekan domain aktif dan pengambilan konfigurasi versi, server koneksi, serta bundle Lua/aset jarak jauh berdasarkan channel 2010001",
+      "source": "dv5/app/src/main/assets/config.bytes:12-16 & global-metadata.dat (0x11ae9e)"
+    }
+  ],
+  "thirdPartySdks": {
+    "firebase": {
+      "projectId": "rummy66-1ce79",
+      "appId": "1:283980955957:android:a49b878a4d1656613d8c7c",
+      "gcmDefaultSenderId": "283980955957",
+      "apiKey": "AIzaSyA96qhhQT7PORWnxC076PKOD9JUQjp1eGM",
+      "storageBucket": "rummy66-1ce79.firebasestorage.app",
+      "sources": [
+        "dv5/app/src/main/res/values/strings.xml:29-34"
+      ]
+    },
+    "adjust": {
+      "presentInSdk": true,
+      "receiver": "com.adjust.sdk.AdjustReferrerReceiver",
+      "localConfigToken": "",
+      "isSandBox": false,
+      "notes": "SDK Adjust terintegrasi; field adJustToken pada config.bytes lokal kosong (kemungkinan diisi dinamis dari server updates).",
+      "sources": [
+        "dv5/app/src/main/AndroidManifest.xml:97-104",
+        "dv5/app/src/main/assets/config.bytes:8-9"
+      ]
+    },
+    "appsflyer": {
+      "presentInSdk": true,
+      "backupRules": "@xml/appsflyer_backup_rules",
+      "localConfigKey": "",
+      "notes": "SDK AppsFlyer terintegrasi; field appsFlyerKey pada config.bytes lokal kosong (kemungkinan diisi dinamis dari server updates).",
+      "sources": [
+        "dv5/app/src/main/AndroidManifest.xml:27-29,93",
+        "dv5/app/src/main/assets/config.bytes:10"
+      ]
+    },
+    "vuplexWebView": {
+      "activity": "com.vuplex.webview.HelperActivity",
+      "nativeLibrary": "libVuplexWebViewAndroid.so",
+      "sources": [
+        "dv5/app/src/main/AndroidManifest.xml:148-150"
+      ]
+    }
+  },
+  "sensitiveFindings": {
+    "cleartextTrafficAllowed": {
+      "androidManifest": true,
+      "sources": [
+        "dv5/app/src/main/AndroidManifest.xml:94"
+      ]
+    },
+    "internalDevUrlsAndIps": [
+      {
+        "url": "http://192.168.1.80:8099/MQMBET/Android/Client",
+        "context": "Internal staging/asset URL (MQMBET) di data.unity3d",
+        "source": "dv5/app/src/main/assets/bin/Data/data.unity3d (offset 0x200a79)"
+      },
+      {
+        "url": "http://172.18.18.28:8000/",
+        "context": "Internal AssetBundles dev server URL (+ /AssetBundles/Search & path D:\\webserver\\AssetBundles)",
+        "source": "dv5/app/src/main/assets/bin/Data/Managed/Metadata/global-metadata.dat (offset 0x30ec7, 0x2bbc12)"
+      },
+      {
+        "url": "http://192.168.1.251/ClientUpdate",
+        "context": "Internal ClientUpdate server URL",
+        "source": "dv5/app/src/main/assets/bin/Data/Managed/Metadata/global-metadata.dat (offset 0x14918)"
+      }
+    ],
+    "hardcodedKeysAndSecrets": [
+      {
+        "name": "google_api_key",
+        "value": "AIzaSyA96qhhQT7PORWnxC076PKOD9JUQjp1eGM",
+        "source": "dv5/app/src/main/res/values/strings.xml:30,32"
+      }
+    ],
+    "metadataInconsistencies": [
+      {
+        "detail": "AndroidManifest package=com.hokitime.app (label HokiTime), BuildConfig APPLICATION_ID=com.hokitime.bet, strings.xml app_name=Test, Firebase project_id=rummy66-1ce79, PlayerSettings companyName=mqm / productName=pkgame, internal URL menyebut MQMBET.",
+        "sources": [
+          "dv5/app/src/main/AndroidManifest.xml:8,90",
+          "dv5/app/src/main/java/com/hokitime/bet/BuildConfig.java:5",
+          "dv5/app/src/main/res/values/strings.xml:8,34",
+          "dv5/app/src/main/assets/bin/Data/data.unity3d (PlayerSettings & 0x200a8b)"
+        ]
+      }
+    ]
+  }
+}

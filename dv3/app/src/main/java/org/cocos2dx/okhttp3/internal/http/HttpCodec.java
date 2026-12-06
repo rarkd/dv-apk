@@ -1,0 +1,25 @@
+package org.cocos2dx.okhttp3.internal.http;
+
+import org.cocos2dx.okhttp3.Request;
+import org.cocos2dx.okhttp3.Response;
+import org.cocos2dx.okhttp3.ResponseBody;
+import org.cocos2dx.okio.Sink;
+
+/* JADX INFO: loaded from: classes.dex */
+public interface HttpCodec {
+    public static final int DISCARD_STREAM_TIMEOUT_MILLIS = 100;
+
+    void cancel();
+
+    Sink createRequestBody(Request request, long j2);
+
+    void finishRequest();
+
+    void flushRequest();
+
+    ResponseBody openResponseBody(Response response);
+
+    Response.Builder readResponseHeaders(boolean z2);
+
+    void writeRequestHeaders(Request request);
+}

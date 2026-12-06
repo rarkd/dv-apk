@@ -1,0 +1,54 @@
+{
+  "submission_id": "SUB-200602",
+  "team": "MEKARA",
+  "seed_domain": "rejekislots.club",
+  "category_claim": "judol",
+  "found_at": "2026-12-06T12:21:36+07:00",
+  "claims": [
+    {"item_code": "EVID_BASIC", "evidence_page": 3},
+    {"item_code": "EVID_ACTIVE", "evidence_page": 3},
+    {"item_code": "EVID_KEYWORD", "evidence_page": 3},
+    {"item_code": "EVID_FINGERPRINT", "evidence_page": 3},
+    {"item_code": "LINK_ALT", "evidence_page": 4},
+    {"item_code": "KLASTER_SIG1", "evidence_page": 4},
+    {"item_code": "KLASTER_SIG2", "evidence_page": 4},
+    {"item_code": "KLASTER_3", "evidence_page": 4},
+    {"item_code": "KLASTER_10", "evidence_page": 4},
+    {"item_code": "LEGAL_CLAIM", "evidence_page": 7},
+    {"item_code": "LEGAL_INCONSISTENT", "evidence_page": 7}
+  ],
+  "cluster_claim": [
+    "rejekislots.xyz",
+    "rejekislots.fun",
+    "rejekislots.top",
+    "rejekislots.net",
+    "rejekislots.com",
+    "0rejekislots.com",
+    "rejekislots.bet",
+    "rejekislots.vip",
+    "rejekislots.online",
+    "rejekislots1.com",
+    "rejekislots2.com",
+    "rejekislots30.com",
+    "rejekislots84.com",
+    "rejekislots.chat",
+    "rejekiht.com",
+    "ifs.vcw2i37nb.com",
+    "service.vcw2i37nb.com",
+    "lo.ckw2i73csjk.com",
+    "d25ez2bu9sf2hl.cloudfront.net"
+  ],
+  "tools_used": [
+    "curl",
+    "python-requests",
+    "dnspython",
+    "whois",
+    "urlscan.io",
+    "headless-chromium",
+    "reportlab"
+  ],
+  "ai_used": [
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)"
+  ],
+  "contact": "eralsadewa85@gmail.com"
+}

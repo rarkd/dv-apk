@@ -1,0 +1,180 @@
+{
+  "app": {
+    "name": "IDN Poker",
+    "package": "com.idn.txh",
+    "apkFile": "dv4/poker-3.apk",
+    "apkSha256": "cc4c6b8f7eef9cc33f9be1bc98b46bee4006c40847733c3a8b2dec2a715a9ddd",
+    "versionName": "3.0.0",
+    "versionCode": 306,
+    "minSdkVersion": 21,
+    "targetSdkVersion": 30,
+    "compileSdkVersion": 30,
+    "engine": "Unity 2019.4.40f1 (IL2CPP + HybridCLR + UniWebView + SmartFox2X)",
+    "signingCertificate": {
+      "subject": "C=US, O=Android, CN=Android Debug",
+      "sha256": "6D:BC:6C:CE:6A:BC:85:52:A4:7C:03:65:91:B3:76:54:F6:E8:81:27:50:E5:78:51:75:64:59:8A:58:A1:7B:C3",
+      "source": "dv4/poker-3.apk (keytool -printcert)"
+    },
+    "sources": [
+      "dv4/poker-3.apk!AndroidManifest.xml",
+      "dv4/poker-3.apk!assets/bin/Data/globalgamemanagers"
+    ]
+  },
+  "domains": {
+    "mainUrls": [
+      {
+        "context": "Poker API process.aspx",
+        "url": "http://api.allnewpoker.net:9051/process.aspx",
+        "source": "dv4/poker-3.apk!assets/CodeLib.dll"
+      },
+      {
+        "context": "Poker API process.aspx (Tianlong)",
+        "url": "http://api.tianlongpoker.net:9051/process.aspx",
+        "source": "dv4/poker-3.apk!assets/CodeLib.dll"
+      },
+      {
+        "context": "Member WebView idntoken",
+        "url": "http://www.allnew888.com/mobi/member/index.aspx?idntoken=",
+        "source": "dv4/poker-3.apk!assets/CodeLib.dll"
+      },
+      {
+        "context": "Member WebView idntoken (Tianlong)",
+        "url": "http://www.tianlong666.com/member/index.aspx?idntoken=",
+        "source": "dv4/poker-3.apk!assets/CodeLib.dll"
+      },
+      {
+        "context": "Fund transfer WebView",
+        "url": "https://m.m88.com/fundtransfer/default.aspx?header=0&s=",
+        "source": "dv4/poker-3.apk!assets/CodeLib.dll"
+      },
+      {
+        "context": "WebSocket lobby live",
+        "url": "ws://live.lobbyplay.com:8080/dwLobby/",
+        "source": "dv4/poker-3.apk!assets/CodeLib.dll"
+      },
+      {
+        "context": "WebSocket lobby dev IP",
+        "url": "ws://103.249.162.223:8080/dwLobby/",
+        "source": "dv4/poker-3.apk!assets/CodeLib.dll"
+      },
+      {
+        "context": "Lobby news",
+        "url": "https://lobby6.lobbyplay.com/misc/news.php",
+        "source": "dv4/poker-3.apk!assets/CodeLib.dll"
+      },
+      {
+        "context": "AssetBundle / version check",
+        "url": "http://static.t7979.xyz",
+        "source": "dv4/poker-3.apk!assets/Assembly-CSharp.dll"
+      },
+      {
+        "context": "Tournament socket / devsuperteam",
+        "url": "http://toursoc.devsuperteam.com:8080",
+        "source": "dv4/poker-3.apk!assets/CodeLib.dll"
+      },
+      {
+        "context": "Avatar CDN",
+        "url": "http://avatar.npselalu.net/Avatar/",
+        "source": "dv4/poker-3.apk!assets/CodeLib.dll"
+      },
+      {
+        "context": "App login endpoint",
+        "url": "https://pokeryaar-app-betaslot.azurewebsites.net/applogin/",
+        "source": "dv4/poker-3.apk!assets/CodeLib.dll"
+      }
+    ]
+  },
+  "endpoints": [
+    {
+      "base": "SmartFox / PHP backend (CodeLib.dll)",
+      "paths": [
+        "/koneksi_login.php",
+        "/koneksi_login_api.php",
+        "/koneksi_cekpin.php",
+        "/koneksi_pin.php",
+        "/koneksi_newpin.php",
+        "/cek_balance.php",
+        "/cek_currency_json.php",
+        "/cek_sessionextend.php",
+        "/flash_deposittxh.php",
+        "/flash_withdrawtxh.php",
+        "/flash_depowdhistory.php",
+        "/flash_changepass.php",
+        "/flash_resetpin.php",
+        "/flash_voucher.php",
+        "/flash_createprivate.php",
+        "/lobby/viewDepoWd.php",
+        "/lobby/viewTrans.php",
+        "/lobby/winlose.php",
+        "/lobby/table.php",
+        "/lobby/jackpot.php",
+        "/lobby/tour-details.php",
+        "/api_cashier.php",
+        "/api_seamless.php",
+        "/captcha/captcha.php",
+        "/captcha/captcha_withdraw.php"
+      ],
+      "source": "dv4/poker-3.apk!assets/CodeLib.dll"
+    },
+    {
+      "method": "GET",
+      "base": "http://static.t7979.xyz",
+      "path": "/mobile?version=...&nocache=...",
+      "description": "Pengecekan versi dan unduhan aset/kode",
+      "source": "dv4/poker-3.apk!assets/Assembly-CSharp.dll"
+    }
+  ],
+  "thirdPartySdks": {
+    "hybridClr": "assets/HybridCLR.Runtime.dll",
+    "smartFox2x": "assets/SmartFox2X.dll",
+    "uniWebView": "com.onevcat.uniwebview.AndroidPlugin",
+    "doTween": "assets/DOTween.dll"
+  },
+  "sensitiveFindings": {
+    "cleartextTrafficAllowed": {
+      "androidManifest": true,
+      "httpAndWsEndpoints": [
+        "http://api.allnewpoker.net:9051/process.aspx",
+        "http://api.tianlongpoker.net:9051/process.aspx",
+        "http://www.allnew888.com/mobi/member/index.aspx?idntoken=",
+        "http://www.tianlong666.com/member/index.aspx?idntoken=",
+        "http://static.t7979.xyz",
+        "http://toursoc.devsuperteam.com:8080",
+        "http://avatar.npselalu.net/Avatar/",
+        "ws://103.249.162.223:8080/dwLobby/",
+        "ws://live.lobbyplay.com:8080/dwLobby/"
+      ],
+      "source": "dv4/poker-3.apk!AndroidManifest.xml"
+    },
+    "debugCertificateAndExposedSymbols": {
+      "debugSigningCert": true,
+      "buildInfo": "Build from DESKTOP-E6GK522 at 2/18/2026 2:30:36 PM",
+      "exposedPdbAndDll": [
+        "assets/CodeLib.pdb (D:\\Project\\Dewa\\Client\\dewa-mobile-client\\CodeLib\\...)",
+        "assets/CodeLib.dll",
+        "assets/Assembly-CSharp.dll"
+      ],
+      "sources": [
+        "dv4/poker-3.apk!assets/build_info.txt",
+        "dv4/poker-3.apk!assets/CodeLib.pdb"
+      ]
+    },
+    "hardcodedServerAndTestIps": [
+      "103.249.162.223:8080 (ws://.../dwLobby/, m_development_tournament)",
+      "103.249.160.21",
+      "103.249.162.8 (___TEST_158_TABLEID_28___)",
+      "103.249.161.242",
+      "http://127.0.0.1:3000 (socket.io)",
+      "http://localhost:12000"
+    ],
+    "rceIndicators": {
+      "severity": "Medium-High (Cleartext HybridCLR/Asset Check & Debug Cert)",
+      "description": "APK memuat HybridCLR.Runtime.dll + DLL mentah di assets/ dengan usesCleartextTraffic=true, pengecekan versi http://static.t7979.xyz/mobile, serta plugin installer vn.suga.sgappinstallplugin.MainActivity (InstallApp).",
+      "sources": [
+        "dv4/poker-3.apk!assets/HybridCLR.Runtime.dll",
+        "dv4/poker-3.apk!assets/Assembly-CSharp.dll",
+        "dv4/poker-3.apk!AndroidManifest.xml"
+      ]
+    }
+  }
+}

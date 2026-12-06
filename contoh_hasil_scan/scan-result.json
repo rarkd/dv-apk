@@ -1,0 +1,56 @@
+{
+  "app": {
+    "name": "71H_Slots",
+    "package": "com.ra16ibt0.a8gp1zn",
+    "versionName": "1.2.4",
+    "versionCode": 1796418646,
+    "minSdkVersion": 23,
+    "targetSdkVersion": 35,
+    "compileSdkVersion": 35,
+    "deepLink": "panda_30000040://open"
+  },
+  "domains": {
+    "mainUrls": [
+      "https://gj2lme.com/main/inicio"
+    ],
+    "domainParams": "sd=3"
+  },
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/api/public/health",
+      "description": "Mengecek ketersediaan domain (HTTP 200 & JSON ok=true)"
+    },
+    {
+      "method": "GET",
+      "path": "/api/public/domain/native?domain=<host>",
+      "description": "Mengambil daftar domain dinamis tiap 10 detik"
+    }
+  ],
+  "thirdPartySdks": {
+    "firebase": {
+      "projectId": "hcom-b5ae7",
+      "appId": "1:774362697094:android:20acc5006ca895f0ae3007",
+      "gcmDefaultSenderId": "774362697094",
+      "apiKey": "AIzaSyD-wlZHJtPSjQvfz5rO2OG_egF9sNp8G1w",
+      "storageBucket": "hcom-b5ae7.firebasestorage.app"
+    },
+    "adjust": {
+      "appToken": "2hhq765fk3k0",
+      "environment": "production",
+      "events": {
+        "register": "lbma4j",
+        "firstrecharge": {
+          "token": "gzbnxe",
+          "revenue": 1.0,
+          "currency": "BRL"
+        }
+      }
+    },
+    "engagelab": {
+      "appKey": "527e841d8ee44505ac1a833a",
+      "channel": "developer",
+      "process": ":remote"
+    }
+  }
+}

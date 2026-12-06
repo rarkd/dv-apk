@@ -1,0 +1,54 @@
+{
+  "submission_id": "SUB-200603",
+  "team": "MEKARA",
+  "seed_domain": "hokitime.net",
+  "category_claim": "judol",
+  "found_at": "2026-12-06T12:49:06+07:00",
+  "claims": [
+    {"item_code": "EVID_BASIC", "evidence_page": 3},
+    {"item_code": "EVID_ACTIVE", "evidence_page": 3},
+    {"item_code": "EVID_KEYWORD", "evidence_page": 3},
+    {"item_code": "EVID_FINGERPRINT", "evidence_page": 3},
+    {"item_code": "LINK_ALT", "evidence_page": 4},
+    {"item_code": "KLASTER_SIG1", "evidence_page": 4},
+    {"item_code": "KLASTER_SIG2", "evidence_page": 4},
+    {"item_code": "KLASTER_3", "evidence_page": 4},
+    {"item_code": "KLASTER_10", "evidence_page": 4},
+    {"item_code": "LEGAL_CLAIM", "evidence_page": 7},
+    {"item_code": "LEGAL_INCONSISTENT", "evidence_page": 7}
+  ],
+  "cluster_claim": [
+    "hokitime.tw",
+    "hokitime.top",
+    "hokitime.club",
+    "hokitime.co",
+    "hokitime.shop",
+    "hokitime.org",
+    "hokitime.cloud",
+    "hokitime.im",
+    "hokitime.cc",
+    "htzy01.top",
+    "htzy02.top",
+    "htzy03.top",
+    "htzy04.top",
+    "htzy05.top",
+    "hth5api01.com",
+    "hth5api02.com",
+    "h5.hokitime11.com",
+    "hokitime.com",
+    "hokitimeplay.com"
+  ],
+  "tools_used": [
+    "curl",
+    "python-urllib",
+    "nslookup",
+    "rdap",
+    "urlscan.io",
+    "headless-chromium",
+    "reportlab"
+  ],
+  "ai_used": [
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)"
+  ],
+  "contact": "eralsadewa85@gmail.com"
+}

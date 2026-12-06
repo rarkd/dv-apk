@@ -1,0 +1,53 @@
+{
+  "submission_id": "SUB-200604",
+  "team": "MEKARA",
+  "seed_domain": "bacan4d.win",
+  "category_claim": "judol",
+  "found_at": "2026-12-06T17:35:49+07:00",
+  "claims": [
+    {"item_code": "EVID_BASIC", "evidence_page": 3},
+    {"item_code": "EVID_ACTIVE", "evidence_page": 3},
+    {"item_code": "EVID_KEYWORD", "evidence_page": 3},
+    {"item_code": "EVID_FINGERPRINT", "evidence_page": 3},
+    {"item_code": "LINK_ALT", "evidence_page": 4},
+    {"item_code": "KLASTER_SIG1", "evidence_page": 4},
+    {"item_code": "KLASTER_SIG2", "evidence_page": 4},
+    {"item_code": "KLASTER_3", "evidence_page": 4},
+    {"item_code": "KLASTER_10", "evidence_page": 4},
+    {"item_code": "LEGAL_CLAIM", "evidence_page": 7},
+    {"item_code": "LEGAL_INCONSISTENT", "evidence_page": 7}
+  ],
+  "cluster_claim": [
+    "bacan4d.vip",
+    "bacan4d.fun",
+    "bacan4d.club",
+    "bacan4d.xyz",
+    "bacan4d.link",
+    "rank.bacan4d.link",
+    "bacan4d1.com",
+    "bacan4d2.com",
+    "bacan4d3.com",
+    "bacan4d.net",
+    "bacan4d.cc",
+    "bacan4d.me",
+    "bacan4d.co",
+    "bacan4d.org",
+    "bacan4dlogin.com",
+    "bacan4d.info",
+    "bacan4dangka.com",
+    "shrtxb4d.live"
+  ],
+  "tools_used": [
+    "curl",
+    "python-urllib",
+    "nslookup",
+    "rdap",
+    "wayback-api",
+    "headless-chromium",
+    "reportlab"
+  ],
+  "ai_used": [
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)"
+  ],
+  "contact": "eralsadewa85@gmail.com"
+}

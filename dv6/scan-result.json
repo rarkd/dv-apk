@@ -1,0 +1,315 @@
+{
+  "app": {
+    "name": "Hoki Luck",
+    "package": "com.hoki.games.luckly",
+    "versionName": "1.0.6",
+    "versionCode": 106,
+    "minSdkVersion": 21,
+    "targetSdkVersion": 35,
+    "compileSdkVersion": 35,
+    "deepLink": "hokiluck://hokiluck.com",
+    "cAppid": 82,
+    "appId": 17,
+    "signingCertificate": {
+      "subject": "CN=lamislot, OU=lamislot, O=lamislot, L=ls, ST=ls, C=65",
+      "sha256": "5C:BB:22:5F:FF:2A:B9:DB:2C:E0:18:BC:BA:DB:D3:78:15:1F:7E:D8:FC:BD:3E:C9:DB:EA:E6:CC:1C:A8:EE:EA",
+      "sha1": "DE:33:1A:0C:99:4D:9C:D2:52:8E:2B:70:A8:3A:6B:3F:9D:DD:CB:17",
+      "source": "dv6/app/src/main/META-INF/CERT.RSA"
+    },
+    "sources": [
+      "dv6/app/src/main/AndroidManifest.xml:3-61",
+      "dv6/app/build.gradle:6-15",
+      "dv6/app/src/main/res/values/strings.xml:3,22-23",
+      "dv6/app/src/main/assets/src/project.jsc (GlobalVar L28726, L28733)"
+    ]
+  },
+  "domains": {
+    "mainUrls": [
+      {
+        "field": "Global.downloadurl",
+        "url": "https://www.hokiluckwin1.com",
+        "source": "dv6/app/src/main/assets/src/project.jsc (dekripsi XXTEA -> GlobalVar L28757)"
+      },
+      {
+        "field": "Global.loginServerAddress",
+        "url": "lo.vdwi3e2983ruio9w83.com",
+        "source": "dv6/app/src/main/assets/src/project.jsc (GlobalVar L28718)"
+      },
+      {
+        "field": "Global.apiUrl",
+        "url": "http://ifs.c2u32883rdbwuql2r83.com",
+        "source": "dv6/app/src/main/assets/src/project.jsc (GlobalVar L28741) & 223 file .manifest di dv6/app/src/main/assets/res/raw-assets/"
+      },
+      {
+        "field": "Global.haoUrl",
+        "url": "https://ifs.c2u32883rdbwuql2r83.com/hao.html",
+        "source": "dv6/app/src/main/assets/src/project.jsc (GlobalVar L28742)"
+      },
+      {
+        "field": "Global.otpurl",
+        "url": "https://service.c2u32883rdbwuql2r83.com/sms/dosend",
+        "source": "dv6/app/src/main/assets/src/project.jsc (GlobalVar L28743)"
+      },
+      {
+        "field": "Global.liveconstomer",
+        "url": "https://www.hokilucksupport.com/chat/pc/v6/index.html?sysnum=fdf670c8d26c42529d54cd0f668257c5",
+        "source": "dv6/app/src/main/assets/src/project.jsc (GlobalVar L28758)"
+      },
+      {
+        "field": "gameRuleUrl / fallbackApi",
+        "url": "https://ifs.yonogamebox.com",
+        "source": "dv6/app/src/main/assets/src/project.jsc (L37891, L64754)"
+      }
+    ],
+    "deepLinkHost": "hokiluck.com",
+    "hotUpdateManifests": {
+      "mainManifest": "dv6/app/src/main/assets/res/raw-assets/8f/8ffdc729-6c03-479a-a1bf-baeb7d618bcf.manifest:1",
+      "packageUrl": "http://ifs.c2u32883rdbwuql2r83.com/GameX/1.1.2.7/Main",
+      "remoteVersionUrl": "http://ifs.c2u32883rdbwuql2r83.com/GameX/Main/version.manifest",
+      "remoteManifestUrl": "http://ifs.c2u32883rdbwuql2r83.com/GameX/Main/project.manifest",
+      "androidAppUrl": "https://www.hokiluckgame.com/",
+      "totalManifestCount": 226,
+      "additionalManifestHosts": [
+        {
+          "host": "ifsa.vevoso09slcom.com",
+          "manifests": [
+            "dv6/app/src/main/assets/res/raw-assets/34/348670ea-c0c0-4c13-88ca-508b57370f25.manifest",
+            "dv6/app/src/main/assets/res/raw-assets/82/82a8ae57-9539-4a65-91b4-34a4f95743ab.manifest"
+          ]
+        },
+        {
+          "host": "ifs.fwui238929sh.com",
+          "manifests": [
+            "dv6/app/src/main/assets/res/raw-assets/9a/9aa315c3-a6cd-422c-a4bf-6c4246bc2800.manifest"
+          ]
+        }
+      ]
+    },
+    "relatedClusterApkUrls": [
+      {
+        "cAppid": 50,
+        "url": "https://d371vry4q6o6n6.cloudfront.net/rejekibet.apk",
+        "source": "dv6/app/src/main/assets/src/project.jsc (L64934)"
+      },
+      {
+        "cAppid": 55,
+        "url": "https://d371vry4q6o6n6.cloudfront.net/jayaslot.apk",
+        "source": "dv6/app/src/main/assets/src/project.jsc (L64934)"
+      },
+      {
+        "cAppid": 52,
+        "url": "https://d145rgnu8sgw0n.cloudfront.net/spinharta.apk",
+        "source": "dv6/app/src/main/assets/src/project.jsc (L64934)"
+      },
+      {
+        "cAppid": 71,
+        "url": "https://d3pkuhvqr5dfkw.cloudfront.net/gems365.apk",
+        "source": "dv6/app/src/main/assets/src/project.jsc (L64934)"
+      },
+      {
+        "cAppid": 501,
+        "url": "https://d2o1nwiz0msxyc.cloudfront.net/bdrummy_AGENT.apk",
+        "source": "dv6/app/src/main/assets/src/project.jsc (L64934)"
+      }
+    ]
+  },
+  "localizationConfig": {
+    "language": "id",
+    "avbLans": ["id", "en"],
+    "mainArea": "Indonesia",
+    "phoneCode": "62",
+    "phoneRegex": "/^8\\d{7,11}$/",
+    "openEWalltes": true,
+    "removeWalletPrefix": ["62", "0"],
+    "source": "dv6/app/src/main/assets/src/project.jsc (GlobalVar L28736-L28760)"
+  },
+  "endpoints": [
+    {
+      "method": "WS/WSS",
+      "base": "lo.vdwi3e2983ruio9w83.com (Global.loginServerAddress)",
+      "path": "/ws",
+      "description": "Koneksi WebSocket login dan server game",
+      "source": "dv6/app/src/main/assets/src/project.jsc (L25598, L25675, L38841)"
+    },
+    {
+      "method": "GET",
+      "base": "lo.vdwi3e2983ruio9w83.com & service.c2u32883rdbwuql2r83.com",
+      "path": "/ping",
+      "description": "Pengecekan status/latensi domain loginServerAddress dan otpurl",
+      "source": "dv6/app/src/main/assets/src/project.jsc (L24009)"
+    },
+    {
+      "method": "GET",
+      "base": "https://service.c2u32883rdbwuql2r83.com/sms/dosend",
+      "path": "",
+      "description": "Pengiriman OTP SMS",
+      "source": "dv6/app/src/main/assets/src/project.jsc (GlobalVar L28743, L49100, L49270, L49445)"
+    },
+    {
+      "method": "GET",
+      "base": "https://ifs.c2u32883rdbwuql2r83.com/hao.html",
+      "path": "",
+      "description": "Mengambil info maintenance, livecs, dan apkurl",
+      "source": "dv6/app/src/main/assets/src/project.jsc (GlobalVar L28742, L24254)"
+    },
+    {
+      "method": "POST",
+      "base": "http://ifs.c2u32883rdbwuql2r83.com (Global.apiUrl)",
+      "path": "/start",
+      "description": "Pelaporan install referrer & client_uuid saat launch",
+      "source": "dv6/app/src/main/assets/src/project.jsc (L26254)"
+    },
+    {
+      "method": "POST",
+      "base": "http://ifs.c2u32883rdbwuql2r83.com (Global.apiUrl)",
+      "path": "/point",
+      "description": "Telemetri event aplikasi",
+      "source": "dv6/app/src/main/assets/src/project.jsc (L58318, L58351)"
+    },
+    {
+      "method": "POST",
+      "base": "http://ifs.c2u32883rdbwuql2r83.com (Global.apiUrl)",
+      "path": "/report",
+      "description": "Pelaporan error aplikasi",
+      "source": "dv6/app/src/main/assets/src/project.jsc (L58335)"
+    },
+    {
+      "method": "POST",
+      "base": "cc.vv.UserManager.payapi (diterima dinamis dari server login)",
+      "path": "index/uploadFile",
+      "description": "Upload gambar (avatar/bukti)",
+      "source": "dv6/app/src/main/assets/src/project.jsc (L70638, L71331, L72394, L72754, L80315, L81414)"
+    },
+    {
+      "method": "GET/POST",
+      "base": "cc.vv.UserManager.payapi + /v1/",
+      "paths": [
+        "sms/index",
+        "index/config",
+        "index/group_icon",
+        "index/bankinfo",
+        "user/balance",
+        "user/banks",
+        "user/editCard",
+        "user/voucher",
+        "user/history",
+        "user/feedback",
+        "user/addinrwallet",
+        "user/addupi",
+        "user/addusdt",
+        "user/addvayuwallet",
+        "order/pay",
+        "order/bank",
+        "draw/alltypes",
+        "draw/drawType",
+        "draw/order",
+        "draw/security",
+        "draw/setpasswd",
+        "kyc/index",
+        "kyc/info",
+        "kyc/name",
+        "kyc/bind",
+        "kyc/bankName",
+        "kyc/checkIfsc",
+        "kyc/drawInfo"
+      ],
+      "description": "Endpoint deposit, withdraw, KYC, dan akun pada payapi (header User-Agent: YD; param uid, token, lang)",
+      "source": "dv6/app/src/main/assets/src/project.jsc (L25414, L30157, L66383-L82674)"
+    }
+  ],
+  "thirdPartySdks": {
+    "firebase": {
+      "projectId": "hokiluck-9717d",
+      "appId": "1:627055673056:android:faa11cce3ba7e148c81a85",
+      "gcmDefaultSenderId": "627055673056",
+      "apiKey": "AIzaSyB9qnV5tYzyCXZySQxZUcjdT654WJ54HzQ",
+      "storageBucket": "hokiluck-9717d.firebasestorage.app",
+      "notificationChannelName": "Yono_push",
+      "notificationChannelDescription": "Yono_push_des",
+      "sources": [
+        "dv6/app/src/main/res/values/strings.xml:4-5,27,29-32,34",
+        "dv6/app/src/main/AndroidManifest.xml:63-75"
+      ]
+    },
+    "cloudCdn": {
+      "awsCloudFront": [
+        "d371vry4q6o6n6.cloudfront.net",
+        "d145rgnu8sgw0n.cloudfront.net",
+        "d3pkuhvqr5dfkw.cloudfront.net",
+        "d2o1nwiz0msxyc.cloudfront.net"
+      ],
+      "source": "dv6/app/src/main/assets/src/project.jsc (L64934)"
+    }
+  },
+  "sensitiveFindings": {
+    "cleartextTrafficAllowed": {
+      "androidManifest": true,
+      "networkSecurityConfig": true,
+      "httpEndpoints": [
+        "http://ifs.c2u32883rdbwuql2r83.com",
+        "http://ifsa.vevoso09slcom.com",
+        "http://ifs.fwui238929sh.com"
+      ],
+      "sources": [
+        "dv6/app/src/main/AndroidManifest.xml:34-35",
+        "dv6/app/src/main/res/xml/network_security_config.xml:3"
+      ]
+    },
+    "internalIpAddresses": [
+      {
+        "ip": "192.168.0.158:80",
+        "context": "Http._url default fallback URL",
+        "source": "dv6/app/src/main/assets/src/project.jsc (L30141)"
+      },
+      {
+        "ip": "192.168.0.1",
+        "context": "Default static field UserManager.ip",
+        "source": "dv6/app/src/main/assets/src/project.jsc (L66947)"
+      }
+    ],
+    "hardcodedKeysAndSecrets": [
+      {
+        "name": "Cocos2d-JS XXTEA Key",
+        "value": "b32a2160-0c63-41",
+        "source": "dv6/app/src/main/lib/arm64-v8a/libcocos2djs.so"
+      },
+      {
+        "name": "Global.P_K",
+        "value": "rbK2RR#PFn7H4vu0!EKaElnWQkOcKU_z",
+        "context": "Kunci dekripsi respons payapi",
+        "source": "dv6/app/src/main/assets/src/project.jsc (GlobalVar L28734, L65456)"
+      },
+      {
+        "name": "Global.P_AK",
+        "value": "j39qexkacw7gtnzrnnlwuibjnd494xhw",
+        "context": "Auth key dekripsi respons payapi",
+        "source": "dv6/app/src/main/assets/src/project.jsc (GlobalVar L28735, L65457)"
+      },
+      {
+        "name": "google_api_key",
+        "value": "AIzaSyB9qnV5tYzyCXZySQxZUcjdT654WJ54HzQ",
+        "source": "dv6/app/src/main/res/values/strings.xml:29,31"
+      }
+    ],
+    "hotUpdateRceRisk": {
+      "severity": "High (Client-side RCE via MitM / compromised hot-update origin)",
+      "cveRegistered": false,
+      "summary": "Cocos2d-JS AssetsManager mengunduh manifest dan skrip pembaruan (.js/.jsc) melalui HTTP polos tanpa verifikasi tanda tangan digital asimetris, lalu memprioritaskan eksekusinya dari HotUpdateSearchPaths.",
+      "factors": [
+        "Cleartext HTTP diizinkan secara global (AndroidManifest.xml:34-35 & network_security_config.xml:3).",
+        "Manifest utama & subgame memakai packageUrl/remoteManifestUrl HTTP (http://ifs.c2u32883rdbwuql2r83.com, http://ifsa.vevoso09slcom.com, http://ifs.fwui238929sh.com).",
+        "main.js:2-33 memuat HotUpdateSearchPaths dan memprioritaskan remote-asset sebelum skrip bawaan APK setelah cc.game.restart() (project.jsc L76146-L76150).",
+        "verifyCallback updater utama (project.jsc L76161-L76175) langsung return true untuk .manifest dan file terkompresi, serta hanya memeriksa MD5 dari manifest HTTP polos.",
+        "verifyCallback updater subgame (project.jsc L83494-L83502) selalu return true tanpa pemeriksaan integritas.",
+        "Kunci XXTEA (b32a2160-0c63-41) tertanam statis di libcocos2djs.so dan runtime JS dapat memanggil Java native bridge via jsb.reflection.callStaticMethod (project.jsc L50026-L50027 ke PlatformAndroidApi)."
+      ],
+      "sources": [
+        "dv6/app/src/main/AndroidManifest.xml:34-35",
+        "dv6/app/src/main/res/xml/network_security_config.xml:3",
+        "dv6/app/src/main/assets/main.js:2-33",
+        "dv6/app/src/main/assets/src/project.jsc (L50026-L50027, L76146-L76175, L83494-L83502)",
+        "dv6/app/src/main/lib/arm64-v8a/libcocos2djs.so"
+      ]
+    }
+  }
+}

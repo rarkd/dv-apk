@@ -1,0 +1,338 @@
+{
+  "app": {
+    "name": "Rejeki Bet",
+    "package": "com.rejeki.fun.games",
+    "versionName": "1.1.9",
+    "versionCode": 119,
+    "minSdkVersion": 21,
+    "targetSdkVersion": 35,
+    "compileSdkVersion": 35,
+    "deepLink": "rejekibet://rejekibet.com",
+    "signingCertificate": {
+      "subject": "CN=lamislot, OU=lamislot, O=lamislot, L=ls, ST=ls, C=65",
+      "sha256": "5C:BB:22:5F:FF:2A:B9:DB:2C:E0:18:BC:BA:DB:D3:78:15:1F:7E:D8:FC:BD:3E:C9:DB:EA:E6:CC:1C:A8:EE:EA",
+      "source": "dv2/app/src/main/META-INF/CERT.RSA"
+    },
+    "apkChannelBlock": {
+      "channel": "3PNM3G9P1L0",
+      "vid": "34477389",
+      "cx": "2026112614401000",
+      "source": "dv2/rejekibet_teleg.apk (APK Sig Block 42; w0/g.java:22-28 & AppActivity.java:263-271)"
+    },
+    "sources": [
+      "dv2/app/src/main/AndroidManifest.xml:3-61",
+      "dv2/app/build.gradle:6-15",
+      "dv2/app/src/main/res/values/strings.xml:3,22-23"
+    ]
+  },
+  "domains": {
+    "mainUrls": [
+      {
+        "field": "Global.downloadurl",
+        "url": "https://rejeki157.xyz",
+        "source": "dv2/app/src/main/assets/src/project.jsc (dekripsi XXTEA -> GlobalVar L28784) & dv2/app/src/main/assets/res/raw-assets/8f/8ffdc729-6c03-479a-a1bf-baeb7d618bcf.manifest:1"
+      },
+      {
+        "field": "Global.loginServerAddress",
+        "url": "lo.fe238hsnj3ei.com",
+        "source": "dv2/app/src/main/assets/src/project.jsc (GlobalVar L28748)"
+      },
+      {
+        "field": "Global.apiUrl",
+        "url": "http://ifs.fc2w3892hjs9.com",
+        "source": "dv2/app/src/main/assets/src/project.jsc (GlobalVar L28767) & 263 file .manifest di dv2/app/src/main/assets/res/raw-assets/"
+      },
+      {
+        "field": "Global.haoUrl",
+        "url": "https://ifs.fc2w3892hjs9.com/hao.html",
+        "source": "dv2/app/src/main/assets/src/project.jsc (GlobalVar L28768)"
+      },
+      {
+        "field": "Global.otpurl",
+        "url": "https://service.fc2w3892hjs9.com/sms/dosend",
+        "source": "dv2/app/src/main/assets/src/project.jsc (GlobalVar L28769)"
+      },
+      {
+        "field": "Global.liveconstomer",
+        "url": "https://chat.ichatlink.net/widget/standalone.html?eid=5ba448c2287aed1530bdf637531a37b2&language=indonesian",
+        "source": "dv2/app/src/main/assets/src/project.jsc (GlobalVar L28785)"
+      }
+    ],
+    "deepLinkHost": "rejekibet.com",
+    "hotUpdateManifests": {
+      "mainManifest": "dv2/app/src/main/assets/res/raw-assets/8f/8ffdc729-6c03-479a-a1bf-baeb7d618bcf.manifest:1",
+      "packageUrl": "http://ifs.fc2w3892hjs9.com/GameX/1.2.4.7/Main",
+      "remoteVersionUrl": "http://ifs.fc2w3892hjs9.com/GameX/Main/version.manifest",
+      "remoteManifestUrl": "http://ifs.fc2w3892hjs9.com/GameX/Main/project.manifest",
+      "androidAppUrl": "https://www.rejeki.vip",
+      "subgameManifestCount": 262
+    },
+    "relatedClusterApkUrls": [
+      {
+        "cAppid": 50,
+        "url": "https://d371vry4q6o6n6.cloudfront.net/rejekibet_agen.apk",
+        "source": "dv2/app/src/main/assets/src/project.jsc (L65652)"
+      },
+      {
+        "cAppid": 55,
+        "url": "https://d371vry4q6o6n6.cloudfront.net/jayaslot2.apk",
+        "source": "dv2/app/src/main/assets/src/project.jsc (L65652)"
+      },
+      {
+        "cAppid": 52,
+        "url": "https://d145rgnu8sgw0n.cloudfront.net/spinharta.apk",
+        "source": "dv2/app/src/main/assets/src/project.jsc (L65652)"
+      },
+      {
+        "cAppid": 56,
+        "url": "https://d2n1qyl3gwuhd1.cloudfront.net/rejekigames_agent.apk",
+        "source": "dv2/app/src/main/assets/src/project.jsc (L65652)"
+      },
+      {
+        "cAppid": 71,
+        "url": "https://d3pkuhvqr5dfkw.cloudfront.net/gems365.apk",
+        "source": "dv2/app/src/main/assets/src/project.jsc (L65652)"
+      },
+      {
+        "cAppid": 75,
+        "url": "https://d2uzxw4zu59zz8.cloudfront.net/WinidnBET_FreeCash.apk",
+        "source": "dv2/app/src/main/assets/src/project.jsc (L65652)"
+      },
+      {
+        "cAppid": 2,
+        "url": "https://dp92t0mhjbqu9.cloudfront.net/yonorummyagent.apk",
+        "source": "dv2/app/src/main/assets/src/project.jsc (L65652)"
+      },
+      {
+        "cAppid": 252,
+        "url": "http://d346lkyti4e4l3.cloudfront.net/PhBingo_WhatsApp.apk",
+        "source": "dv2/app/src/main/assets/src/project.jsc (L65652)"
+      },
+      {
+        "cAppid": 253,
+        "url": "https://d2r7hw7xw2zul2.cloudfront.net/tara777app.apk",
+        "source": "dv2/app/src/main/assets/src/project.jsc (L65652)"
+      },
+      {
+        "cAppid": 1,
+        "url": "https://d3aeng3pmq21ul.cloudfront.net/Agent.apk",
+        "source": "dv2/app/src/main/assets/src/project.jsc (L65652)"
+      },
+      {
+        "cAppid": 501,
+        "url": "https://d2o1nwiz0msxyc.cloudfront.net/bdrummy_AGENT.apk",
+        "source": "dv2/app/src/main/assets/src/project.jsc (L65652)"
+      }
+    ]
+  },
+  "endpoints": [
+    {
+      "method": "WS/WSS",
+      "base": "lo.fe238hsnj3ei.com (Global.loginServerAddress)",
+      "path": "/ws",
+      "description": "Koneksi WebSocket login dan server game",
+      "source": "dv2/app/src/main/assets/src/project.jsc (L38812)"
+    },
+    {
+      "method": "GET",
+      "base": "lo.fe238hsnj3ei.com & service.fc2w3892hjs9.com",
+      "path": "/ping",
+      "description": "Pengecekan status/latensi domain loginServerAddress dan otpurl",
+      "source": "dv2/app/src/main/assets/src/project.jsc (L23493)"
+    },
+    {
+      "method": "GET",
+      "base": "https://service.fc2w3892hjs9.com/sms/dosend",
+      "path": "",
+      "description": "Pengiriman OTP SMS/WhatsApp/Voice",
+      "source": "dv2/app/src/main/assets/src/project.jsc (L28769)"
+    },
+    {
+      "method": "GET",
+      "base": "https://ifs.fc2w3892hjs9.com/hao.html",
+      "path": "",
+      "description": "Mengambil info maintenance, livecs, dan apkurl",
+      "source": "dv2/app/src/main/assets/src/project.jsc (L28768, L23787)"
+    },
+    {
+      "method": "POST",
+      "base": "http://ifs.fc2w3892hjs9.com (Global.apiUrl)",
+      "path": "/start",
+      "description": "Pelaporan install referrer & ddid saat launch",
+      "source": "dv2/app/src/main/assets/src/project.jsc (L26289)"
+    },
+    {
+      "method": "POST",
+      "base": "http://ifs.fc2w3892hjs9.com (Global.apiUrl)",
+      "path": "/point",
+      "description": "Telemetri event aplikasi",
+      "source": "dv2/app/src/main/assets/src/project.jsc (L59114)"
+    },
+    {
+      "method": "POST",
+      "base": "http://ifs.fc2w3892hjs9.com (Global.apiUrl)",
+      "path": "/report",
+      "description": "Pelaporan error aplikasi",
+      "source": "dv2/app/src/main/assets/src/project.jsc (L59131)"
+    },
+    {
+      "method": "POST",
+      "base": "cc.vv.UserManager.payapi (diterima dinamis dari server login)",
+      "path": "index/uploadFile",
+      "description": "Upload gambar (avatar/bukti)",
+      "source": "dv2/app/src/main/assets/src/project.jsc (L71359)"
+    },
+    {
+      "method": "GET/POST",
+      "base": "cc.vv.UserManager.payapi + /v1/",
+      "paths": [
+        "sms/index",
+        "index/config",
+        "index/group_icon",
+        "index/bankinfo",
+        "user/balance",
+        "user/banks",
+        "user/editCard",
+        "user/voucher",
+        "user/history",
+        "user/feedback",
+        "user/addinrwallet",
+        "user/addupi",
+        "user/addusdt",
+        "user/addvayuwallet",
+        "order/pay",
+        "order/bank",
+        "draw/alltypes",
+        "draw/drawType",
+        "draw/order",
+        "draw/security",
+        "draw/setpasswd",
+        "kyc/index",
+        "kyc/info",
+        "kyc/bind",
+        "kyc/bankName",
+        "kyc/checkIfsc",
+        "kyc/drawInfo"
+      ],
+      "description": "Endpoint deposit, withdraw, KYC, dan akun pada payapi (header User-Agent: YD; param uid, token, lang)",
+      "source": "dv2/app/src/main/assets/src/project.jsc (L25450, L30143, L67140-L67220, L69841-L76220)"
+    }
+  ],
+  "thirdPartySdks": {
+    "firebase": {
+      "projectId": "rejeki-bet",
+      "appId": "1:872456050804:android:2de9123ad33fbf1b37d921",
+      "gcmDefaultSenderId": "872456050804",
+      "apiKey": "AIzaSyDt3rPx4mN9Jb8vXxX6caTox8u48AukJMU",
+      "storageBucket": "rejeki-bet.appspot.com",
+      "sources": [
+        "dv2/app/src/main/res/values/strings.xml:27,29-32,34",
+        "dv2/app/src/main/AndroidManifest.xml:63-75"
+      ]
+    },
+    "liveChat": {
+      "provider": "iChatLink",
+      "url": "https://chat.ichatlink.net/widget/standalone.html?eid=5ba448c2287aed1530bdf637531a37b2&language=indonesian",
+      "source": "dv2/app/src/main/assets/src/project.jsc (L28785)"
+    },
+    "cloudCdn": {
+      "awsCloudFront": [
+        "d371vry4q6o6n6.cloudfront.net",
+        "d145rgnu8sgw0n.cloudfront.net",
+        "d2n1qyl3gwuhd1.cloudfront.net",
+        "d3pkuhvqr5dfkw.cloudfront.net",
+        "d2uzxw4zu59zz8.cloudfront.net",
+        "dp92t0mhjbqu9.cloudfront.net",
+        "d346lkyti4e4l3.cloudfront.net",
+        "d2r7hw7xw2zul2.cloudfront.net",
+        "d3aeng3pmq21ul.cloudfront.net",
+        "d2o1nwiz0msxyc.cloudfront.net"
+      ],
+      "source": "dv2/app/src/main/assets/src/project.jsc (L65652)"
+    }
+  },
+  "sensitiveFindings": {
+    "cleartextTrafficAllowed": {
+      "androidManifest": true,
+      "networkSecurityConfig": true,
+      "httpEndpoints": [
+        "http://ifs.fc2w3892hjs9.com",
+        "http://d346lkyti4e4l3.cloudfront.net/PhBingo_WhatsApp.apk"
+      ],
+      "sources": [
+        "dv2/app/src/main/AndroidManifest.xml:34-35",
+        "dv2/app/src/main/res/xml/network_security_config.xml:3"
+      ]
+    },
+    "internalIpAddresses": [
+      {
+        "ip": "192.168.0.158:80",
+        "context": "Http._url default fallback URL",
+        "source": "dv2/app/src/main/assets/src/project.jsc (L30127)"
+      },
+      {
+        "ip": "192.168.0.1",
+        "context": "Default static field UserManager.ip",
+        "source": "dv2/app/src/main/assets/src/project.jsc (L67607)"
+      }
+    ],
+    "hardcodedKeysAndSecrets": [
+      {
+        "name": "Cocos2d-JS XXTEA Key",
+        "value": "b32a2160-0c63-41",
+        "source": "dv2/app/src/main/lib/arm64-v8a/libcocos2djs.so (offset 0x112cb3b)"
+      },
+      {
+        "name": "Global.P_K",
+        "value": "rbK2RR#PFn7H4vu0!EKaElnWQkOcKU_z",
+        "context": "Kunci dekripsi respons payapi",
+        "source": "dv2/app/src/main/assets/src/project.jsc (L28762, L66175)"
+      },
+      {
+        "name": "Global.P_AK",
+        "value": "j39qexkacw7gtnzrnnlwuibjnd494xhw",
+        "context": "Auth key dekripsi respons payapi",
+        "source": "dv2/app/src/main/assets/src/project.jsc (L28763, L66175)"
+      },
+      {
+        "name": "google_api_key",
+        "value": "AIzaSyDt3rPx4mN9Jb8vXxX6caTox8u48AukJMU",
+        "source": "dv2/app/src/main/res/values/strings.xml:29,31"
+      }
+    ],
+    "rceIndicators": {
+      "severity": "High (MitM / Server-Controlled Hot-Update Code Execution)",
+      "cleartextHotUpdateWithoutSignature": {
+        "description": "jsb.AssetsManager mengunduh manifest dan paket JS/aset pembaruan melalui HTTP cleartext (http://ifs.fc2w3892hjs9.com) dengan usesCleartextTraffic=true tanpa tanda tangan kriptografis.",
+        "subgameVerifyCallback": "Mengembalikan true tanpa syarat (return !0;) tanpa cek hash/signature",
+        "mainVerifyCallback": "Melewati cek untuk file compressed/.manifest dan hanya membandingkan MD5 terhadap manifest HTTP yang tidak bertanda tangan",
+        "sources": [
+          "dv2/app/src/main/AndroidManifest.xml:34-35",
+          "dv2/app/src/main/res/xml/network_security_config.xml:3",
+          "dv2/app/src/main/assets/res/raw-assets/8f/8ffdc729-6c03-479a-a1bf-baeb7d618bcf.manifest:1",
+          "dv2/app/src/main/assets/src/project.jsc (initHotupdate L76558-L76568, main verifyCallback L76910-L76924, subgame verifyCallback L84407-L84415)"
+        ]
+      },
+      "evalSinksInBundle": [
+        {
+          "symbol": "DebugPanel.prototype.exeCmd -> eval(cmdStr)",
+          "source": "dv2/app/src/main/assets/src/project.jsc (L16655-L16663)"
+        },
+        {
+          "symbol": "Script.prototype.runInThisContext -> eval(this.code)",
+          "source": "dv2/app/src/main/assets/src/project.jsc (L12710-L12712)"
+        }
+      ],
+      "deepLinkAndWebViewBridge": {
+        "description": "Deep link ACTION_VIEW diteruskan lewat JsTool.sendToPlatformApiCbFunc -> Cocos2dxJavascriptJavaBridge.evalString dengan JSONObject.toString() (ter-escape di layer Java). Cocos2dxWebView menghapus searchBoxJavaBridge_ dan memakai intercept skema URL mJSScheme.",
+        "sources": [
+          "dv2/app/src/main/java/org/cocos2dx/javascript/AppActivity.java:86-109",
+          "dv2/app/src/main/java/org/cocos2dx/javascript/JsTool.java:35",
+          "dv2/app/src/main/java/org/cocos2dx/lib/Cocos2dxWebView.java:83-90,139-144",
+          "dv2/app/src/main/java/org/cocos2dx/lib/Cocos2dxWebViewHelper.java:165",
+          "dv2/app/src/main/assets/src/project.jsc (onOpenAppByURL L24742)"
+        ]
+      }
+    }
+  }
+}

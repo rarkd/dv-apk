@@ -1,0 +1,9 @@
+package com.google.android.gms.internal.measurement;
+
+/* JADX INFO: renamed from: com.google.android.gms.internal.measurement.i2, reason: case insensitive filesystem */
+/* JADX INFO: loaded from: classes.dex */
+public final class C0166i2 extends T3 implements A4 {
+    /* synthetic */ C0166i2(AbstractC0145f2 abstractC0145f2) {
+        super(C0173j2.zza);
+    }
+}

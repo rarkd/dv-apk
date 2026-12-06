@@ -1,0 +1,66 @@
+{
+  "app": {
+    "name": "Bacan4D",
+    "package": "com.webview.bacan4d",
+    "apkFile": "dv10/bacan4d_3.apk",
+    "apkSha256": "3757b488327da0392566893846f54a500da2dd1885e053a53e8ecf6443187fb5",
+    "versionName": "1.0",
+    "versionCode": 1,
+    "minSdkVersion": 21,
+    "targetSdkVersion": 33,
+    "compileSdkVersion": 33,
+    "engine": "Native Android WebView Wrapper (AppCompatActivity)",
+    "signingCertificate": {
+      "subject": "C=US, O=Android, CN=Android Debug",
+      "sha256": "9B:EA:16:EF:3E:4B:E5:A0:AC:64:65:7A:EA:69:01:FE:96:AC:7C:B8:A7:C5:6A:3E:ED:40:0D:85:95:7A:D9:48",
+      "source": "dv10/bacan4d_3.apk (keytool -printcert)"
+    },
+    "sources": [
+      "dv10/bacan4d_3.apk!AndroidManifest.xml",
+      "dv10/bacan4d_3.apk!classes3.dex (Lcom/webview/bacan4d/MainActivity;)"
+    ]
+  },
+  "domains": {
+    "mainUrls": [
+      {
+        "context": "WebView initial loadUrl in MainActivity.onCreate",
+        "url": "http://5.22.211.147/bacan4d/index.html",
+        "source": "dv10/bacan4d_3.apk!classes3.dex (Lcom/webview/bacan4d/MainActivity;.onCreate)"
+      }
+    ]
+  },
+  "endpoints": [
+    {
+      "method": "GET (WebView)",
+      "base": "http://5.22.211.147",
+      "path": "/bacan4d/index.html",
+      "description": "Halaman utama Bacan4D dimuat langsung melalui WebView dengan JavaScript & DOM Storage aktif",
+      "source": "dv10/bacan4d_3.apk!classes3.dex"
+    }
+  ],
+  "thirdPartySdks": {},
+  "sensitiveFindings": {
+    "cleartextTrafficAllowed": {
+      "androidManifest": true,
+      "httpEndpoints": [
+        "http://5.22.211.147/bacan4d/index.html"
+      ],
+      "source": "dv10/bacan4d_3.apk!AndroidManifest.xml:24"
+    },
+    "debuggableAndDebugCert": {
+      "androidDebuggable": true,
+      "buildConfigDebug": true,
+      "buildType": "debug",
+      "debugSigningCert": true,
+      "sources": [
+        "dv10/bacan4d_3.apk!AndroidManifest.xml:21",
+        "dv10/bacan4d_3.apk!classes3.dex (Lcom/webview/bacan4d/BuildConfig;)"
+      ]
+    },
+    "rceIndicators": {
+      "severity": "Medium (MitM WebView JS Injection + Debuggable Build)",
+      "description": "Tidak ditemukan addJavascriptInterface khusus pada MainActivity, namun WebView memuat URL HTTP polos (http://5.22.211.147/bacan4d/index.html) dengan setJavaScriptEnabled(true), setDomStorageEnabled(true), dan android:debuggable=true sehingga rentan injeksi JS lewat MitM jaringan maupun debugging lokal.",
+      "source": "dv10/bacan4d_3.apk!classes3.dex (Lcom/webview/bacan4d/MainActivity;.onCreate)"
+    }
+  }
+}

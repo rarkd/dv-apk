@@ -1,0 +1,113 @@
+{
+  "app": {
+    "name": "GacorApp",
+    "stringsXmlAppName": "Test",
+    "package": "com.gacorapp.app",
+    "packageConfigBytes": "com.gacorapp001.app",
+    "buildConfigPackage": "com.gacorapp.bet",
+    "apkFile": "dv12/com.gacorapp001.app.apk",
+    "apkSha256": "ea422a2f99c2dc225e4ff1e3d6e1a2e3b7d6e9d3937540dc91ca5e0b5aa8bf51",
+    "duplicateNote": "Identik byte-per-byte dengan dv14/com.gacorapp001.app.apk",
+    "versionName": "1.0.3",
+    "versionCode": 1000,
+    "minSdkVersion": 21,
+    "targetSdkVersion": 34,
+    "compileSdkVersion": 33,
+    "channel": 2028001,
+    "engine": "Unity 2019.4.40f1 (IL2CPP + xLua + HybridCLR/hotupdatedll + Vuplex WebView)",
+    "signingCertificate": {
+      "subject": "C=bb, ST=b, L=b, O=b, OU=b, CN=bb",
+      "sha256": "28:91:05:25:AD:45:F7:26:67:A4:D9:2E:E1:DB:D7:9A:66:E1:1C:DF:86:65:0D:0B:D5:5F:25:F0:21:E6:F3:31",
+      "note": "Sertifikat penandatangan identik dengan dv5/com.hokitime.app.apk",
+      "source": "dv12/com.gacorapp001.app.apk (keytool -printcert)"
+    },
+    "sources": [
+      "dv12/com.gacorapp001.app.apk!AndroidManifest.xml",
+      "dv12/com.gacorapp001.app.apk!assets/config.bytes",
+      "dv12/com.gacorapp001.app.apk!assets/packageConfig.bytes"
+    ]
+  },
+  "domains": {
+    "updateUrls": [
+      "https://gacorappapp.org/updates",
+      "https://gacorappapp.co/updates",
+      "https://gacorappapp.cc/updates",
+      "https://gacorappapp.com/updates",
+      "https://gacorappapp.net/updates"
+    ],
+    "source": "dv12/com.gacorapp001.app.apk!assets/config.bytes"
+  },
+  "endpoints": [
+    {
+      "method": "GET",
+      "base": "gacorappapp.{org,co,cc,com,net}",
+      "path": "/updates",
+      "description": "Endpoint hot-update DLL/aset (versions.csv: hotupdatedll, hotupdatestart, mscorlibdll, systemcoredll, systemdll)",
+      "source": "dv12/com.gacorapp001.app.apk!assets/config.bytes & assets/versions.csv"
+    }
+  ],
+  "thirdPartySdks": {
+    "firebase": {
+      "projectId": "rummy66-1ce79",
+      "appId": "1:283980955957:android:a49b878a4d1656613d8c7c",
+      "gcmDefaultSenderId": "283980955957",
+      "apiKey": "AIzaSyA96qhhQT7PORWnxC076PKOD9JUQjp1eGM",
+      "storageBucket": "rummy66-1ce79.firebasestorage.app",
+      "note": "project_id, appId, senderId, dan storageBucket sama dengan dv5",
+      "source": "dv12/com.gacorapp001.app.apk!resources.arsc"
+    },
+    "adjust": {
+      "appToken": "nxqd1xvkw7wg",
+      "events": {
+        "Login": "fvqyw6",
+        "Register": "m62foy",
+        "FirstDeposit": "fcr2hz",
+        "RepeatDeposit": "826fqe"
+      },
+      "sources": [
+        "dv12/com.gacorapp001.app.apk!assets/config.bytes",
+        "dv12/com.gacorapp001.app.apk!assets/adjust/nxqd1xvkw7wg.txt"
+      ]
+    },
+    "vuplexWebView": "com.vuplex.webview.WebView"
+  },
+  "sensitiveFindings": {
+    "cleartextTrafficAllowed": {
+      "androidManifest": true,
+      "source": "dv12/com.gacorapp001.app.apk!AndroidManifest.xml"
+    },
+    "internalIpAddresses": [
+      {
+        "ip": "172.18.18.28:8000",
+        "context": "Internal AssetBundles dev server URL (//AssetBundles/Search)",
+        "source": "dv12/com.gacorapp001.app.apk!assets/bin/Data/Managed/Metadata/global-metadata.dat"
+      },
+      {
+        "ip": "192.168.1.251",
+        "context": "http://192.168.1.251/ClientUpdate",
+        "source": "dv12/com.gacorapp001.app.apk!assets/bin/Data/Managed/Metadata/global-metadata.dat"
+      }
+    ],
+    "hardcodedKeysAndSecrets": [
+      {
+        "name": "google_api_key",
+        "value": "AIzaSyA96qhhQT7PORWnxC076PKOD9JUQjp1eGM",
+        "source": "dv12/com.gacorapp001.app.apk!resources.arsc"
+      },
+      {
+        "name": "Adjust App Token",
+        "value": "nxqd1xvkw7wg",
+        "source": "dv12/com.gacorapp001.app.apk!assets/config.bytes"
+      }
+    ],
+    "rceIndicators": {
+      "severity": "Medium-High (HybridCLR/xLua Remote Update & Vuplex WebView Flags)",
+      "description": "Memuat sistem hot-update DLL/Lua (hotupdatedll, hotgameupdatedll, libxlua.so) dari 5 domain updateUrls gacorappapp.*, serta kelas Vuplex WebView (SetIgnoreCertificateErrors, setWebContentsDebuggingEnabled, _vuplexBridge).",
+      "sources": [
+        "dv12/com.gacorapp001.app.apk!assets/versions.csv",
+        "dv12/com.gacorapp001.app.apk!assets/bin/Data/Managed/Metadata/global-metadata.dat",
+        "dv12/com.gacorapp001.app.apk!classes.dex"
+      ]
+    }
+  }
+}

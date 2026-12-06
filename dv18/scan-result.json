@@ -1,0 +1,144 @@
+{
+  "app": {
+    "name": "Dermagawin",
+    "package": "com.dermagawin",
+    "apkFile": "dv18/dermagawin.apk",
+    "apkSha256": "282ab652f48c414643372d419a38920cb0ed2a17e7045eede489cb6e9a6fe299",
+    "versionName": "4.1.85",
+    "versionCode": 29,
+    "minSdkVersion": 24,
+    "targetSdkVersion": 36,
+    "compileSdkVersion": 36,
+    "engine": "Flutter (Dart AOT libapp.so + flutter_inappwebview)",
+    "methodChannels": [
+      "URL_LAUNCHER_HELPER",
+      "com.onix/signatures"
+    ],
+    "signingCertificate": {
+      "subject": "CN=Unknown, OU=Unknown, O=Unknown, L=Unknown, ST=Unknown, C=Unknown",
+      "sha256": "57:E5:BA:4E:3C:AA:95:6A:01:DE:3F:67:B9:04:E0:64:4B:B4:7E:92:CC:B4:4A:A4:9F:6B:0B:4B:01:03:9C:AE",
+      "source": "dv18/dermagawin.apk (keytool -printcert)"
+    },
+    "sources": [
+      "dv18/dermagawin.apk!AndroidManifest.xml",
+      "dv18/dermagawin.apk!classes.dex (Lcom/MainActivity;)"
+    ]
+  },
+  "domains": {
+    "mainUrls": [
+      {
+        "context": "Mobile API v2 backend (Onix/GaliSlot white-label)",
+        "url": "https://mobileapp.commonsvc.com/api/v2/",
+        "source": "dv18/dermagawin.apk!lib/arm64-v8a/libapp.so"
+      },
+      {
+        "context": "Firebase Realtime Database dynamic config",
+        "url": "https://api-3m4-ns2-2-default-rtdb.firebaseio.com",
+        "source": "dv18/dermagawin.apk!resources.arsc"
+      },
+      {
+        "context": "Static assets CDN (themes & tutorials)",
+        "url": "https://files.sitestatic.net",
+        "source": "dv18/dermagawin.apk!lib/arm64-v8a/libapp.so & assets/flutter_assets/assets/themes/*.json"
+      },
+      {
+        "context": "CSS theme host",
+        "url": "http://css.apkstore888.com/",
+        "source": "dv18/dermagawin.apk!lib/arm64-v8a/libapp.so"
+      },
+      {
+        "context": "Staging/guide image host",
+        "url": "https://tec188idrstg.8882928.com/assets/images/guide_imgs/Pintu-1.png",
+        "source": "dv18/dermagawin.apk!lib/arm64-v8a/libapp.so"
+      },
+      {
+        "context": "Embedded APK download link",
+        "url": "https://www.ios88app.com/android/poker.apk",
+        "source": "dv18/dermagawin.apk!lib/arm64-v8a/libapp.so"
+      },
+      {
+        "context": "Referral register URL (localization_id.json)",
+        "url": "http://tec188.testbet123.com/register?ref=128565",
+        "source": "dv18/dermagawin.apk!assets/flutter_assets/assets/locale/localization_id.json"
+      },
+      {
+        "context": "Referral register URL (localization_*.json)",
+        "url": "http://www.396club.com/register?id:36923",
+        "source": "dv18/dermagawin.apk!assets/flutter_assets/assets/locale/localization_en.json"
+      }
+    ]
+  },
+  "endpoints": [
+    {
+      "base": "https://mobileapp.commonsvc.com/api/v2/ (routes in libapp.so)",
+      "paths": [
+        "/deposit",
+        "/withdrawal",
+        "/load_deposit_form",
+        "/bank/",
+        "/e-wallet/",
+        "/gameLauncher",
+        "/getProviderGames",
+        "/member-verification",
+        "/submitMemberVerification",
+        "/my-promo"
+      ],
+      "source": "dv18/dermagawin.apk!lib/arm64-v8a/libapp.so"
+    }
+  ],
+  "thirdPartySdks": {
+    "firebase": {
+      "projectId": "api-3m4-ns2-2",
+      "appId": "1:50757648885:android:65b752301b93e37b4920bc",
+      "gcmDefaultSenderId": "50757648885",
+      "apiKey": "AIzaSyBmzljnmy5u4ngzPSNgG6Dh2YLCHDBntx8",
+      "storageBucket": "api-3m4-ns2-2.firebasestorage.app",
+      "databaseUrl": "https://api-3m4-ns2-2-default-rtdb.firebaseio.com",
+      "defaultWebClientId": "50757648885-vgprtbt1l28nij1bn2jv746k3p7e73rr.apps.googleusercontent.com",
+      "source": "dv18/dermagawin.apk!resources.arsc"
+    },
+    "flutterInAppWebView": "com.pichillilorenzo.flutter_inappwebview_android",
+    "urlLauncher": "io.flutter.plugins.urllauncher.WebViewActivity",
+    "openFileApkInstaller": "com.crazecoder.openfile.FileProvider"
+  },
+  "sensitiveFindings": {
+    "cleartextTrafficAllowed": {
+      "androidManifest": true,
+      "httpEndpoints": [
+        "http://css.apkstore888.com/",
+        "http://tec188.testbet123.com/register?ref=128565",
+        "http://www.396club.com/register?id:36923"
+      ],
+      "source": "dv18/dermagawin.apk!AndroidManifest.xml"
+    },
+    "sensitivePermissions": [
+      "android.permission.REQUEST_INSTALL_PACKAGES",
+      "android.permission.MANAGE_EXTERNAL_STORAGE",
+      "android.permission.ACCESS_FINE_LOCATION",
+      "android.permission.USE_BIOMETRIC"
+    ],
+    "leakedBuildPaths": [
+      "/D:/MASSBUILD/repos/onix-test/flutter_migration/.dart_tool/flutter_build/dart_plugin"
+    ],
+    "hardcodedKeysAndSecrets": [
+      {
+        "name": "google_api_key",
+        "value": "AIzaSyBmzljnmy5u4ngzPSNgG6Dh2YLCHDBntx8",
+        "source": "dv18/dermagawin.apk!resources.arsc"
+      },
+      {
+        "name": "firebase_database_url",
+        "value": "https://api-3m4-ns2-2-default-rtdb.firebaseio.com",
+        "source": "dv18/dermagawin.apk!resources.arsc"
+      }
+    ],
+    "rceIndicators": {
+      "severity": "Low-Medium (APK Side-load Installer & WebView Bridge)",
+      "description": "Tidak ada dynamic code loading Java/DEX di classes*.dex (Dart AOT libapp.so), namun aplikasi meminta izin REQUEST_INSTALL_PACKAGES + MANAGE_EXTERNAL_STORAGE bersama plugin openfile & tautan APK eksternal (ios88app.com/android/poker.apk), serta usesCleartextTraffic=true.",
+      "sources": [
+        "dv18/dermagawin.apk!AndroidManifest.xml",
+        "dv18/dermagawin.apk!lib/arm64-v8a/libapp.so"
+      ]
+    }
+  }
+}

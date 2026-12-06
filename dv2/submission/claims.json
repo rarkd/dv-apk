@@ -1,0 +1,52 @@
+{
+  "submission_id": "SUB-200601",
+  "team": "MEKARA",
+  "seed_domain": "rejeki157.xyz",
+  "category_claim": "judol",
+  "found_at": "2026-12-06T11:24:35+07:00",
+  "claims": [
+    {"item_code": "EVID_BASIC", "evidence_page": 3},
+    {"item_code": "EVID_ACTIVE", "evidence_page": 3},
+    {"item_code": "EVID_KEYWORD", "evidence_page": 3},
+    {"item_code": "EVID_FINGERPRINT", "evidence_page": 3},
+    {"item_code": "LINK_ALT", "evidence_page": 4},
+    {"item_code": "KLASTER_SIG1", "evidence_page": 4},
+    {"item_code": "KLASTER_SIG2", "evidence_page": 4},
+    {"item_code": "KLASTER_3", "evidence_page": 4},
+    {"item_code": "KLASTER_10", "evidence_page": 4},
+    {"item_code": "LEGAL_CLAIM", "evidence_page": 7},
+    {"item_code": "LEGAL_INCONSISTENT", "evidence_page": 7}
+  ],
+  "cluster_claim": [
+    "rejeki150.xyz",
+    "rejeki151.xyz",
+    "rejeki152.xyz",
+    "rejeki153.xyz",
+    "rejeki160.xyz",
+    "rejeki.vip",
+    "rejekibet.com",
+    "rejekibet20.com",
+    "rejekibet6.com",
+    "rejekibethelp.com",
+    "ifs.fc2w3892hjs9.com",
+    "service.fc2w3892hjs9.com",
+    "lo.fe238hsnj3ei.com",
+    "spinhartahelp.com",
+    "chat-winidnbet.com",
+    "yonoslotshelp.com",
+    "jaihoarcadehelp.com",
+    "d371vry4q6o6n6.cloudfront.net"
+  ],
+  "tools_used": [
+    "curl",
+    "python-requests",
+    "dnspython",
+    "whois",
+    "headless-chromium",
+    "reportlab"
+  ],
+  "ai_used": [
+    "deepseek/deepseek-v4.1-flash:uncensored via Netra (api.netraruntime.com)"
+  ],
+  "contact": "eralsadewa85@gmail.com"
+}
